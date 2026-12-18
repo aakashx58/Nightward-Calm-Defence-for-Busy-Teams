@@ -1,0 +1,6 @@
+{
+  "name": "Nightward",
+  "description": "Calm Defence for Busy Teams. Nightward helps modern teams stay ahead of threats with intelligent monitoring, rapid response and security built for what's next.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
