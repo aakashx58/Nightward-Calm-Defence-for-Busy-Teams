@@ -2,6 +2,8 @@
 
 Landing page for **Nightward**, a cybersecurity company built around the concept of *"security sold as comfort"*: a pure black outer frame holding a pale grey stage with looped velvet-and-shield video, followed by two black panels featuring an infinite partners marquee and three service cards with live WebGL-matted 3D icons.
 
+<img width="2608" height="1496" alt="Macbook-Air-localhost (2)" src="https://github.com/user-attachments/assets/696d75b9-a1e5-4ccb-8d12-16f0d0b7eba0" />
+
 ## Features
 
 - **Responsive Proportional Scaling (`--u`)**: Fluidly scales from a `1440×900` desktop canvas (`width / 1440`) down to mobile (`min(width / 390, 1.5px)` at `820px` and below) with a `2 + 1` tablet card layout (`560px–820px`).
